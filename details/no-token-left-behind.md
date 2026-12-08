@@ -4,6 +4,6 @@ This repository from Apple holds PyTorch code for research on classifying and ge
 
 ## Links
 
-- Repository: <https://github.com/apple-aiml-research/ml-no-token-left-behind>
+- Repository: <https://github.com/apple-aiml-research/ml-no-[redacted secret]>
 
 Listed under Image Recognition & Vision, AI Image Generators.
