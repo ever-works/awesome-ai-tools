@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,143 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,145 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -48,7 +48,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [AI Humanizers](categories/ai-humanizers.md) (72)
 - [Plagiarism Checkers](categories/plagiarism-checkers.md) (25)
 - [Grammar & Spelling Checkers](categories/grammar-checkers.md) (39)
-- [Essay Graders & Feedback](categories/essay-checkers.md) (33)
+- [Essay Graders & Feedback](categories/essay-checkers.md) (34)
 - [AI Image Generators](categories/image-generators.md) (356)
 - [Text to Image](categories/text-to-image.md) (168)
 - [Image to Image](categories/image-to-image.md) (102)
@@ -82,7 +82,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Text to Video](categories/text-to-video.md) (133)
 - [Image to Video](categories/image-to-video.md) (87)
 - [Video to Video](categories/video-to-video.md) (16)
-- [AI Video Editors](categories/video-editors.md) (226)
+- [AI Video Editors](categories/video-editors.md) (227)
 - [Video Enhancers](categories/video-enhancers.md) (27)
 - [Short Clips & Repurposing](categories/short-clips.md) (104)
 - [UGC & Ad Videos](categories/ugc-ad-videos.md) (87)
@@ -152,7 +152,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [CRM](categories/crm.md) (154)
 - [Review Management](categories/review-management.md) (33)
 - [Marketing Content & Plans](categories/marketing-content.md) (194)
-- [Learning Assistants](categories/learning-assistants.md) (353)
+- [Learning Assistants](categories/learning-assistants.md) (354)
 - [Homework Help](categories/homework-help.md) (74)
 - [Language Learning](categories/language-learning.md) (80)
 - [Courses & Tutorials](categories/courses-tutorials.md) (178)
