@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,145 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,146 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -142,11 +142,11 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Real Estate](categories/real-estate.md) (34)
 - [SEO](categories/seo-tools.md) (153)
 - [AI Search Visibility (GEO)](categories/ai-search-visibility.md) (190)
-- [Social Media Management](categories/social-media.md) (335)
+- [Social Media Management](categories/social-media.md) (336)
 - [LinkedIn Tools](categories/linkedin-tools.md) (77)
 - [YouTube Tools](categories/youtube-tools.md) (57)
 - [Advertising](categories/advertising.md) (205)
-- [Marketing Analytics](categories/marketing-analytics.md) (243)
+- [Marketing Analytics](categories/marketing-analytics.md) (244)
 - [Lead Generation](categories/lead-generation.md) (344)
 - [Sales Assistants](categories/sales-assistants.md) (318)
 - [CRM](categories/crm.md) (154)
