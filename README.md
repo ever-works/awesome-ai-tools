@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,155 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,156 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -79,12 +79,12 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [3D Model Generators](categories/3d-generators.md) (116)
 - [Charts & Infographics](categories/charts-infographics.md) (55)
 - [AI Video Generators](categories/video-generators.md) (388)
-- [Text to Video](categories/text-to-video.md) (134)
+- [Text to Video](categories/text-to-video.md) (135)
 - [Image to Video](categories/image-to-video.md) (88)
 - [Video to Video](categories/video-to-video.md) (16)
 - [AI Video Editors](categories/video-editors.md) (227)
 - [Video Enhancers](categories/video-enhancers.md) (27)
-- [Short Clips & Repurposing](categories/short-clips.md) (105)
+- [Short Clips & Repurposing](categories/short-clips.md) (106)
 - [UGC & Ad Videos](categories/ugc-ad-videos.md) (87)
 - [AI Avatars & Talking Heads](categories/ai-avatars-video.md) (56)
 - [Lip Sync](categories/lip-sync.md) (34)
@@ -142,7 +142,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Real Estate](categories/real-estate.md) (34)
 - [SEO](categories/seo-tools.md) (153)
 - [AI Search Visibility (GEO)](categories/ai-search-visibility.md) (190)
-- [Social Media Management](categories/social-media.md) (336)
+- [Social Media Management](categories/social-media.md) (337)
 - [LinkedIn Tools](categories/linkedin-tools.md) (77)
 - [YouTube Tools](categories/youtube-tools.md) (57)
 - [Advertising](categories/advertising.md) (206)
