@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,153 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,155 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -23,9 +23,9 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Text to Speech](categories/text-to-speech.md) (225)
 - [Speech to Text](categories/speech-to-text.md) (141)
 - [Voice Cloning](categories/voice-cloning.md) (93)
-- [Code Assistants](categories/code-assistants.md) (523)
-- [Developer Tools](categories/developer-tools.md) (853)
-- [Agent Builders & Frameworks](categories/agent-builders.md) (464)
+- [Code Assistants](categories/code-assistants.md) (524)
+- [Developer Tools](categories/developer-tools.md) (854)
+- [Agent Builders & Frameworks](categories/agent-builders.md) (465)
 - [Chatbot Builders](categories/chatbot-builders.md) (115)
 - [Customer Support](categories/customer-support.md) (450)
 - [Large Language Models](categories/llms.md) (142)
@@ -112,7 +112,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Web Scraping & Data Extraction](categories/web-scraping.md) (96)
 - [AI Security](categories/ai-security.md) (165)
 - [Autonomous Agents](categories/autonomous-agents.md) (255)
-- [Workflow Automation](categories/workflow-automation.md) (389)
+- [Workflow Automation](categories/workflow-automation.md) (390)
 - [Productivity Tools](categories/productivity-tools.md) (271)
 - [Meeting Assistants](categories/meeting-assistants.md) (131)
 - [Recorders & Note Takers](categories/recorders-note-takers.md) (90)
@@ -149,9 +149,9 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Marketing Analytics](categories/marketing-analytics.md) (245)
 - [Lead Generation](categories/lead-generation.md) (344)
 - [Sales Assistants](categories/sales-assistants.md) (318)
-- [CRM](categories/crm.md) (154)
+- [CRM](categories/crm.md) (155)
 - [Review Management](categories/review-management.md) (33)
-- [Marketing Content & Plans](categories/marketing-content.md) (194)
+- [Marketing Content & Plans](categories/marketing-content.md) (195)
 - [Learning Assistants](categories/learning-assistants.md) (354)
 - [Homework Help](categories/homework-help.md) (74)
 - [Language Learning](categories/language-learning.md) (80)
