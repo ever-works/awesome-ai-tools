@@ -11,12 +11,12 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,156 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,157 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
 - [AI Chatbots](categories/ai-chatbots.md) (247)
-- [AI Search Engines](categories/ai-search-engines.md) (158)
+- [AI Search Engines](categories/ai-search-engines.md) (159)
 - [Content Generators](categories/content-generators.md) (276)
 - [Copywriting](categories/copywriting.md) (47)
 - [Blog Writing](categories/blog-writing.md) (50)
@@ -24,7 +24,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Speech to Text](categories/speech-to-text.md) (141)
 - [Voice Cloning](categories/voice-cloning.md) (93)
 - [Code Assistants](categories/code-assistants.md) (524)
-- [Developer Tools](categories/developer-tools.md) (854)
+- [Developer Tools](categories/developer-tools.md) (855)
 - [Agent Builders & Frameworks](categories/agent-builders.md) (465)
 - [Chatbot Builders](categories/chatbot-builders.md) (115)
 - [Customer Support](categories/customer-support.md) (450)
@@ -183,7 +183,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [ML Platforms & Training](categories/ml-platforms.md) (167)
 - [GPU Cloud](categories/gpu-cloud.md) (74)
 - [AI Governance & Safety](categories/ai-governance.md) (350)
-- [Agent Infrastructure](categories/agent-infrastructure.md) (492)
+- [Agent Infrastructure](categories/agent-infrastructure.md) (493)
 - [AI Devices & Robots](categories/ai-devices-robots.md) (80)
 
 ## ⭐ Featured
