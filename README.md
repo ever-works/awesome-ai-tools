@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,163 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,164 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -169,7 +169,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Health & Medicine](categories/health-medicine.md) (139)
 - [Mental Health & Wellbeing](categories/mental-health.md) (44)
 - [Sports & Fitness](categories/sports-fitness.md) (38)
-- [Religion & Spirituality](categories/religion-spirituality.md) (22)
+- [Religion & Spirituality](categories/religion-spirituality.md) (23)
 - [Pets](categories/pets.md) (8)
 - [Fun Tools](categories/fun-tools.md) (115)
 - [Games & Game Development](categories/games-game-dev.md) (108)
