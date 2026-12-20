@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,169 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,171 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -130,7 +130,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Mind Maps](categories/mind-maps.md) (41)
 - [Diagrams & Flowcharts](categories/diagrams-flowcharts.md) (44)
 - [Forms & Surveys](categories/forms-surveys.md) (59)
-- [Data Analysis & BI](categories/data-analysis.md) (376)
+- [Data Analysis & BI](categories/data-analysis.md) (377)
 - [Accounting & Bookkeeping](categories/accounting.md) (108)
 - [Tax](categories/tax.md) (23)
 - [Investing & Trading](categories/investing-trading.md) (109)
@@ -146,7 +146,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [LinkedIn Tools](categories/linkedin-tools.md) (77)
 - [YouTube Tools](categories/youtube-tools.md) (57)
 - [Advertising](categories/advertising.md) (206)
-- [Marketing Analytics](categories/marketing-analytics.md) (245)
+- [Marketing Analytics](categories/marketing-analytics.md) (246)
 - [Lead Generation](categories/lead-generation.md) (344)
 - [Sales Assistants](categories/sales-assistants.md) (319)
 - [CRM](categories/crm.md) (155)
@@ -177,7 +177,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Open-Source Models](categories/open-source-models.md) (245)
 - [Model APIs & Hosting](categories/model-apis-hosting.md) (156)
 - [Local AI](categories/local-ai.md) (65)
-- [LLM Gateways & Routers](categories/llm-gateways.md) (185)
+- [LLM Gateways & Routers](categories/llm-gateways.md) (186)
 - [Vector Databases & Search](categories/vector-databases.md) (561)
 - [LLM Ops & Evaluation](categories/llmops-observability.md) (175)
 - [ML Platforms & Training](categories/ml-platforms.md) (167)
