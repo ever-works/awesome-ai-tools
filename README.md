@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,174 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,177 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -57,12 +57,12 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Photo Restoration](categories/photo-restoration.md) (31)
 - [Background Removers](categories/background-removers.md) (54)
 - [Background Generators](categories/background-generators.md) (28)
-- [Avatars & Headshots](categories/avatar-generators.md) (102)
+- [Avatars & Headshots](categories/avatar-generators.md) (103)
 - [AI Art Generators](categories/art-generators.md) (100)
 - [Illustration Generators](categories/illustration.md) (49)
 - [Anime & Comics](categories/anime-comics.md) (34)
 - [Pixel Art](categories/pixel-art.md) (10)
-- [Tattoo Design](categories/tattoo-design.md) (7)
+- [Tattoo Design](categories/tattoo-design.md) (8)
 - [Fashion & Virtual Try-On](categories/fashion-try-on.md) (51)
 - [Image to Prompt](categories/image-to-prompt.md) (12)
 - [Image Recognition & Vision](categories/image-recognition.md) (195)
@@ -140,7 +140,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Legal & Contracts](categories/legal.md) (99)
 - [Naming & Domains](categories/naming-domains.md) (9)
 - [Real Estate](categories/real-estate.md) (34)
-- [SEO](categories/seo-tools.md) (153)
+- [SEO](categories/seo-tools.md) (154)
 - [AI Search Visibility (GEO)](categories/ai-search-visibility.md) (190)
 - [Social Media Management](categories/social-media.md) (337)
 - [LinkedIn Tools](categories/linkedin-tools.md) (77)
