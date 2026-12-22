@@ -11,11 +11,11 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,177 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,179 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
-- [AI Chatbots](categories/ai-chatbots.md) (247)
+- [AI Chatbots](categories/ai-chatbots.md) (248)
 - [AI Search Engines](categories/ai-search-engines.md) (160)
 - [Content Generators](categories/content-generators.md) (276)
 - [Copywriting](categories/copywriting.md) (47)
@@ -50,14 +50,14 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Grammar & Spelling Checkers](categories/grammar-checkers.md) (39)
 - [Essay Graders & Feedback](categories/essay-checkers.md) (34)
 - [AI Image Generators](categories/image-generators.md) (358)
-- [Text to Image](categories/text-to-image.md) (168)
+- [Text to Image](categories/text-to-image.md) (169)
 - [Image to Image](categories/image-to-image.md) (104)
 - [AI Photo Editors](categories/photo-editors.md) (235)
 - [Image Upscalers & Enhancers](categories/image-enhancers.md) (93)
 - [Photo Restoration](categories/photo-restoration.md) (31)
 - [Background Removers](categories/background-removers.md) (54)
 - [Background Generators](categories/background-generators.md) (28)
-- [Avatars & Headshots](categories/avatar-generators.md) (103)
+- [Avatars & Headshots](categories/avatar-generators.md) (104)
 - [AI Art Generators](categories/art-generators.md) (100)
 - [Illustration Generators](categories/illustration.md) (49)
 - [Anime & Comics](categories/anime-comics.md) (34)
@@ -172,7 +172,7 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Religion & Spirituality](categories/religion-spirituality.md) (23)
 - [Pets](categories/pets.md) (8)
 - [Fun Tools](categories/fun-tools.md) (115)
-- [Games & Game Development](categories/games-game-dev.md) (108)
+- [Games & Game Development](categories/games-game-dev.md) (109)
 - [Characters & Companions](categories/characters-companions.md) (79)
 - [Open-Source Models](categories/open-source-models.md) (245)
 - [Model APIs & Hosting](categories/model-apis-hosting.md) (156)
