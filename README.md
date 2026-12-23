@@ -11,7 +11,7 @@ Website: [ai-tools.ever.works](https://ai-tools.ever.works)
 This directory is built and maintained with the [Ever Works](https://ever.works) platform. Its data lives in [awesome-ai-tools-data](https://github.com/ever-works/awesome-ai-tools-data).
 
 
-> **11,179 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
+> **11,181 items in 170 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [ai-tools.ever.works](https://ai-tools.ever.works).
 
 ## 📑 Categories
 
@@ -24,13 +24,13 @@ This directory is built and maintained with the [Ever Works](https://ever.works)
 - [Speech to Text](categories/speech-to-text.md) (141)
 - [Voice Cloning](categories/voice-cloning.md) (93)
 - [Code Assistants](categories/code-assistants.md) (524)
-- [Developer Tools](categories/developer-tools.md) (855)
+- [Developer Tools](categories/developer-tools.md) (856)
 - [Agent Builders & Frameworks](categories/agent-builders.md) (465)
 - [Chatbot Builders](categories/chatbot-builders.md) (115)
 - [Customer Support](categories/customer-support.md) (450)
 - [Large Language Models](categories/llms.md) (142)
 - [Personal Assistants](categories/personal-assistants.md) (178)
-- [Browser Assistants & Extensions](categories/browser-assistants.md) (70)
+- [Browser Assistants & Extensions](categories/browser-assistants.md) (71)
 - [Prompt Tools](categories/prompt-tools.md) (107)
 - [Writing Assistants](categories/writing-assistants.md) (173)
 - [SEO Writing](categories/seo-writing.md) (101)
